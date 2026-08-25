@@ -1,0 +1,6 @@
+- `[x]` Implementing SQLite Database Layer (MyDbHelper)
+- `[x]` Adding "Save to Favorites" UI to MainActivity
+- `[x]` Creating Favorites list UI (activity_favorites and item_favorite)
+- `[x]` Implementing FavoritesActivity and Adapter
+- `[x]` Wiring up MainActivity with DB and Navigation
+- `[x]` Final verification
